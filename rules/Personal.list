@@ -1,5 +1,3 @@
-#cf-monitor
-DOMAIN,cftz.zoecc.de5.net
 #MoviePilot
 #DOMAIN-SUFFIX,themoviedb.org
 #DOMAIN-SUFFIX,tmdb.org
@@ -9,3 +7,8 @@ DOMAIN-SUFFIX,iill.top
 DOMAIN-KEYWORD,npoe23nsr
 #lucky
 DOMAIN-SUFFIX,letsencrypt.org
+#影巢/栖影
+DOMAIN,re0.me
+DOMAIN,hdhaven.com
+#cf-monitor
+DOMAIN,cftz.zoecc.de5.net
